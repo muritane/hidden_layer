@@ -1,1 +1,37 @@
 # hidden_layer
+## short
+Target group: people that want to learn how learn
+
+Idea: hidden layer & build it yourself
+
+Desired result: engineering way of thinking
+
+Procedure: school like
+
+## long
+Target group:
+* not sure what to do with life
+* not sure what topic to learn
+* not sure what job to take
+* nothing to do
+* want to do something
+* want to learn new skill
+* want to learn how to learn
+
+Idea:
+* Hidden layer:
+  * Task: To describe mathematically transformation from 3-DoF rotational robot space to cartesian coordinates. 
+  * Hidden layer learning: Spherical coordinates.
+* Build it yourself:
+  * Task: To learn how Harris corner detection works
+  * Building: Write a program that implements Harris corner detection.
+* Hidden layer + Build it yourself: Creating tasks that can be built and something useful to learn in the hidden layer.
+  * Example: To learn programming while solving task of creating line following toy car in arduino. 
+
+Desired result:
+* Less frustation because learning is done in hidden layer and not explicitly.
+* More motivation because there is a specific application.
+* More productivity because there is something to build.
+* More self organization because no one says how to learn in the hidden layer.
+* More self esteem because of the accumulated knowledge while building things yourself.
+
