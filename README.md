@@ -64,3 +64,22 @@ Marketing: social media mostly, open-door day
 Staff: teachers, secretary
 
 Costs: staff, marketing, occupancy, facility and teaching materials, operation costs, food and consumables
+
+## detailed programming example
+Target group: students
+
+To learn: basic programming skills
+
+Procedure:
+* Introduction: What should motivate to learn new things?
+ * Relevant is only the knowledge about yourself and your environment.
+ * Self-esteem comes from how deeply you know about yourself and your environment.
+* Goal: What students should do?
+ * Task: A simple program how the human body works.
+* How: Which constraints should be followed during the project.
+ * Programming language: Python 3.x
+ * Environment: Jupyter notebook
+ * Desired output: Showing a notebook example
+
+
+
