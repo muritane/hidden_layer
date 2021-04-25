@@ -35,3 +35,14 @@ Desired result:
 * More self organization because no one says how to learn in the hidden layer.
 * More self esteem because of the accumulated knowledge while building things yourself.
 
+Focus:
+* Human and immediate environment
+ * Physiology: about your body
+ * Neuroscience: about you
+ * Informatics: about the computer systems around you
+ * Physics: about the world phenomena around you
+
+Procedure:
+* Take topic to learn
+* Find appropriate application
+* Create a project that needs the desired topic to be learned to achieve the desired application
