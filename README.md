@@ -74,6 +74,7 @@ Procedure:
 * Introduction: What should motivate to learn new things?
   * Relevant is only the knowledge about yourself and your environment.
   * Self-esteem comes from how deeply you know about yourself and your environment.
+  * Feeling of security and reliance comes from how good your models reflect reality.
 * Goal: What students should do?
   * Task: A simple program how the human body works.
 * How: Which constraints should be followed during the project.
