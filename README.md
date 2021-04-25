@@ -43,6 +43,6 @@ Focus:
  * Physics: about the world phenomena around you
 
 Procedure:
-* Take topic to learn
-* Find appropriate application
+* Take a topic to learn
+* Find an appropriate application
 * Create a project that needs the desired topic to be learned to achieve the desired application
