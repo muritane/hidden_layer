@@ -83,6 +83,7 @@ Procedure:
   * Environment: Jupyter notebook
   * I don't know: Search for someone who knows, e.g. on a search website 
   * Desired output: Showing a notebook example
+  * Body can only grow if there are oxygen and nutrients
 
 
 
