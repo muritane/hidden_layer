@@ -80,6 +80,7 @@ Procedure:
 * How: Which constraints should be followed during the project.
   * Programming language: Python 3.x
   * Environment: Jupyter notebook
+  * I don't know: Search for someone who knows, e.g. on a search website 
   * Desired output: Showing a notebook example
 
 
