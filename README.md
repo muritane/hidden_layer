@@ -73,6 +73,7 @@ To learn: basic programming skills
 Procedure:
 * Introduction: What should motivate to learn new things?
   * Relevant is only the knowledge about yourself and your environment.
+  * You don't learn for someone else, rather for yourself, to know more about yourself and your environment.
   * Self-esteem comes from how deeply you know about yourself and your environment.
   * Feeling of security and reliance comes from how good your models reflect reality.
 * Goal: What students should do?
