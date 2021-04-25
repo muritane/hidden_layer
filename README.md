@@ -81,6 +81,7 @@ Procedure:
 * How: Which constraints should be followed during the project.
   * Programming language: Python 3.x
   * Environment: Jupyter notebook
+  * Where to save: github.com
   * I don't know: Search for someone who knows, e.g. on a search website 
   * Desired output: Showing a notebook example
   * Body can only grow if there are oxygen and nutrients
