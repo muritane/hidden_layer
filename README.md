@@ -6,7 +6,7 @@ Idea: hidden layer & build it yourself
 
 Desired result: engineering way of thinking
 
-Procedure: school like
+Procedure: complementary school like
 
 ## long
 Target group:
@@ -54,5 +54,13 @@ Procedure:
 * Find an appropriate application
 * Create a project that needs the desired topic to be learned to achieve the desired application
 
-
 ## detailed
+Location: small room or online, later expansion
+
+Target group: students, later children and adults
+
+Marketing: social media mostly, open-door day
+
+Staff: teachers, secretary
+
+Costs: staff, marketing, occupancy, facility and teaching materials, operation costs, food and consumables
