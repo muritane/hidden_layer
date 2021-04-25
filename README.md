@@ -41,6 +41,7 @@ Focus:
  * Neuroscience: about you
  * Informatics: about the computer systems around you
  * Physics: about the world phenomena around you
+ * Earth science: about the planet you live on
 
 Procedure:
 * Take a topic to learn
