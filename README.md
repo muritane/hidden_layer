@@ -42,12 +42,12 @@ Desired result:
 * More self esteem because of the accumulated knowledge while building things yourself.
 
 Focus:
-* Human and immediate environment
- * Physiology: about your body
- * Neuroscience: about you
- * Informatics: about the computer systems around you
- * Physics: about the world phenomena around you
- * Earth science: about the planet you live on
+* Human and immediate environment:
+  * Physiology: about your body
+  * Neuroscience: about you
+  * Informatics: about the computer systems around you
+  * Physics: about the world phenomena around you
+  * Earth science: about the planet you live on
 
 Procedure:
 * Take a topic to learn
@@ -72,14 +72,14 @@ To learn: basic programming skills
 
 Procedure:
 * Introduction: What should motivate to learn new things?
- * Relevant is only the knowledge about yourself and your environment.
- * Self-esteem comes from how deeply you know about yourself and your environment.
+  * Relevant is only the knowledge about yourself and your environment.
+  * Self-esteem comes from how deeply you know about yourself and your environment.
 * Goal: What students should do?
- * Task: A simple program how the human body works.
+  * Task: A simple program how the human body works.
 * How: Which constraints should be followed during the project.
- * Programming language: Python 3.x
- * Environment: Jupyter notebook
- * Desired output: Showing a notebook example
+  * Programming language: Python 3.x
+  * Environment: Jupyter notebook
+  * Desired output: Showing a notebook example
 
 
 
