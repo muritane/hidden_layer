@@ -27,6 +27,11 @@ Idea:
   * Building: Write a program that implements Harris corner detection.
 * Hidden layer + Build it yourself: Creating tasks that can be built and something useful to learn in the hidden layer.
   * Example: To learn programming while solving task of creating line following toy car in arduino. 
+  * Example: To learn derivative, error function and artificial neural nets by building one from scratch.
+  * Example: To learn how CPUs work by writing a calculator in assembler.
+  * Example: To learn physiology by creating a virtual human.
+  * Example: To learn how brain works by writing a program with SNN, e.g. in nengo.
+  * Example: To learn physics by writing a physics engine from scratch.
 
 Desired result:
 * Less frustation because learning is done in hidden layer and not explicitly.
