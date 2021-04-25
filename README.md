@@ -6,7 +6,7 @@ Idea: hidden layer & build it yourself
 
 Desired result: engineering way of thinking
 
-Procedure: complementary school like
+Procedure: teaching course
 
 ## long
 Target group:
