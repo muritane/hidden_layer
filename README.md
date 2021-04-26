@@ -40,6 +40,7 @@ Desired result:
 * More productivity because something will be built.
 * More self organization because no one says how to learn in the hidden layer.
 * More self esteem because of the accumulated knowledge while building things yourself.
+* More creativity because creativity is directly proportional to the number of associations for the desired topic.
 
 Focus:
 * Human and immediate environment:
