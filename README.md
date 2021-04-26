@@ -15,7 +15,7 @@ Target group:
 * not sure what job to take
 * nothing to do
 * want to do something
-* want to learn new skill
+* want to learn a new skill
 * want to learn how to learn
 
 Idea:
@@ -35,12 +35,13 @@ Idea:
   * Example: To learn physics by writing a physics engine from scratch.
 
 Desired result:
-* Less frustation because learning is done in hidden layer and not explicitly.
+* Less frustation because learning is done in the hidden layer and not explicitly, i.e. tools are learned in the hidden layer, e.g. programming or math.
 * More motivation because there is a specific application.
 * More productivity because something will be built.
 * More self organization because no one says how to learn in the hidden layer.
 * More self esteem because of the accumulated knowledge while building things yourself.
 * More creativity because creativity is directly proportional to the number of associations for the desired topic.
+* More efficiency: what is learned can be applied in other areas, as the knowlegde is based on real world applications. 
 
 Focus:
 * Human and immediate environment:
