@@ -4,6 +4,8 @@ Target group: people that want to learn how learn
 
 Idea: hidden layer & build it yourself
 
+Focus: human and immediate environment
+
 Desired result: engineering way of thinking
 
 Procedure: teaching course
