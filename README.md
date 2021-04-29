@@ -271,6 +271,6 @@ Earth science: about the planet you live on
 
 ## top down approach
 1. Human <---> Environment
-2. (Interaction of organ systems) <---> (Interaction of environment systems)
-3. (Interaction of organs, tissues and cells) <---> (Interaction of environment objects)
+2. (Interaction of organ systems) <---> (Interaction of environmental systems)
+3. (Interaction of organs, tissues and cells) <---> (Interaction of environmental objects)
 4. (Interaction of molecules and atoms) <---> (Interaction of molecules and atoms)
