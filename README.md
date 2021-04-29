@@ -114,8 +114,35 @@ Physiology: about your body
   * Plants
   * Animals
   * Fungi
+
 Neuroscience: about you
-* 
+* Affective
+* Behavioral
+* Cellular
+* Clinical
+* Cognitive
+* Computational
+* Cultural
+* Developmental
+* Evolutionary
+* Molecular
+* Neural engineering
+* Neuroanatomy
+* Neurochemistry
+* Neuroethology
+* Neurogastronomy
+* Neurogenetics
+* Neuroimaging
+* Neuroimmunology
+* Neuroinformatics
+* Neurolinguistics
+* Neurophysics
+* Neurophysiology
+* Neuropsychology
+* Paleoneurobiology
+* Social neuroscience
+* Systems neuroscience
+
 Sociology:
 * Culture
   * Art
@@ -149,9 +176,12 @@ Sociology:
 * Stratification, poverty, and inequality
 * Urban and rural sociology
   * Community sociology
+
 Informatics: about the computer systems around you
 * 
+
 Physics: about the world phenomena around you
 * 
+
 Earth science: about the planet you live on
 * 
