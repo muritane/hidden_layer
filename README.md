@@ -110,7 +110,7 @@ Physiology: about your body
     * Genom
   * Molecules
   * Elements
-* Difference to other organisms
+* Other organisms
   * Plants
   * Animals
   * Fungi
@@ -216,7 +216,70 @@ Informatics: about the computer systems around you
 * systems and control
 
 Physics: about the world phenomena around you
-* 
+* Astronomy
+  * Astrodynamics
+  * Astrometry
+  * Astrophysics
+  * Celestial mechanics
+  * Extragalactic astronomy
+  * Galactic astronomy
+  * Physical cosmology
+  * Planetary science
+  * Stellar astronomy
+* Atmospheric physics
+* Atomic, molecular, and optical physics
+  * Optics
+* Biophysics
+  * Neurophysics
+  * Polymer physics
+  * Quantum biology
+* Chemical physics
+* Computational physics
+* Condensed matter physics
+* Electricity
+* Electromagnetism
+* Geophysics
+* Magnetism
+* Mathematical physics
+* Mechanics
+  * Aerodynamics
+  * Biomechanics
+  * Classical mechanics
+  * Kinematics
+  * Homeokinetics
+  * Continuum mechanics
+  * Dynamics
+  * Fluid mechanics
+  * Fluid statics
+  * Fluid kinematics
+  * Fluid dynamics
+  * Statics
+* Statistical mechanics
+* Thermodynamics
+* Nuclear physics
+* Particle physics
+* Psychophysics
+* Plasma physics
+* Quantum physics
+* Relativity
+  * General Relativity
+  * Special Relativity
+* Other
+  * Agrophysics
+  * Soil physics
+  * Cryogenics
+  * Econophysics
+  * Materials physics
+  * Vehicle dynamics
+  * Philosophy of physics
 
 Earth science: about the planet you live on
-* 
+* Geology
+* Physical geography
+* Geophysics and geodesy
+* Geochemistry
+* Soil science
+* Ecology
+* Hydrology, oceanography and limnology
+* Glaciology
+* Atmospheric sciences
