@@ -61,7 +61,7 @@ Location: small room or online, later expansion
 
 Target group: students, later children and adults
 
-Marketing: social media mostly, open-door day
+Marketing: social media mostly, open days
 
 Staff: teachers, secretary
 
