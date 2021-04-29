@@ -178,7 +178,42 @@ Sociology:
   * Community sociology
 
 Informatics: about the computer systems around you
-* 
+* artificial intelligence
+* computation and language
+* computational complexity
+* computational engineering, finance, and science
+* computational geometry
+* computational game theory
+* computer vision and pattern recognition
+* computers and society
+* cryptography and security
+* data structures and algorithms
+* databases and digital libraries
+* distributed, parallel and cluster computing
+* emerging technologies
+* formal languages and automata theory
+* graphics
+* hardware architecture
+* human-computer Interaction
+* information retrieval
+* information theory
+* logic in computer science
+* machine learning
+* mathematical software
+* multiagent systems
+* multimedia
+* networking and internet architecture
+* neural computing and evolutionary computing
+* numerical analysis
+* operating systems
+* performance
+* programming languages
+* robotics
+* social and information networks
+* software engineering
+* sound
+* symbolic computation
+* systems and control
 
 Physics: about the world phenomena around you
 * 
