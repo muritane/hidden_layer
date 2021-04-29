@@ -46,13 +46,12 @@ Desired result:
 * More efficiency: what is learned can be applied in other areas, as the knowlegde is based on real world applications. 
 
 Focus:
-* Human and immediate environment:
-  * Physiology: about your body
-  * Neuroscience: about you
-  * Sociology: about people around you
-  * Informatics: about the computer systems around you
-  * Physics: about the world phenomena around you
-  * Earth science: about the planet you live on
+* Physiology: about your body
+* Neuroscience: about you
+* Sociology: about people around you
+* Informatics: about the computer systems around you
+* Physics: about the world phenomena around you
+* Earth science: about the planet you live on
 
 Procedure:
 * Take a topic to learn
@@ -145,7 +144,7 @@ Neuroscience: about you
 * Social neuroscience
 * Systems neuroscience
 
-Sociology:
+Sociology: about people around you
 * Culture
   * Art
   * Music
