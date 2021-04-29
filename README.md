@@ -47,6 +47,7 @@ Focus:
 * Human and immediate environment:
   * Physiology: about your body
   * Neuroscience: about you
+  * Sociology: about people around you
   * Informatics: about the computer systems around you
   * Physics: about the world phenomena around you
   * Earth science: about the planet you live on
@@ -67,10 +68,10 @@ Staff: teachers, secretary
 
 Costs: staff, marketing, occupancy, facility and teaching materials, operation costs, food and consumables
 
-## detailed programming example
+## programming example
 Target group: students
 
-To learn: basic programming skills
+To learn: basic programming
 
 Procedure:
 * Introduction: What should motivate to learn new things?
@@ -88,5 +89,69 @@ Procedure:
   * Desired output: Showing a notebook example
   * Body can only grow if there are oxygen and nutrients
 
-
-
+## focus expansion
+Physiology: about your body
+* Composition
+  * Systems
+    * Circulatory
+    * Digestive
+    * Endocrine
+    * Immune
+    * Integumentary
+    * Lymphatic
+    * Musculoskeletal
+    * Nervous
+    * Reproductive
+    * Respiratory
+    * Urinary
+  * Organs
+  * Tissues
+  * Cells
+    * Genom
+  * Molecules
+  * Elements
+* Difference to other organisms
+  * Plants
+  * Animals
+  * Fungi
+Neuroscience: about you
+* 
+Sociology:
+* Culture
+  * Art
+  * Music
+  * Literature
+* Criminality, deviance, law and punishment
+* Communications and information technologies
+  * Internet and digital media
+  * Media
+* Economic sociology
+  * Work
+  * Employment
+  * Industry
+* Education
+* Environment
+  * Human ecology
+  * Social pre-wiring 
+* Family, gender, and sexuality
+* Health, illness, and the body
+  * Death, dying, bereavement
+* Knowledge and science
+* Leisure
+* Peace, war, and conflict
+* Political sociology
+* Public sociology
+* Race and ethnic relations
+* Religion
+* Social change and develepment
+* Social networks
+* Social psychology
+* Stratification, poverty, and inequality
+* Urban and rural sociology
+  * Community sociology
+Informatics: about the computer systems around you
+* 
+Physics: about the world phenomena around you
+* 
+Earth science: about the planet you live on
+* 
