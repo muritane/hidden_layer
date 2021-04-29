@@ -284,3 +284,9 @@ Earth science: about the planet you live on
 * Hydrology, oceanography and limnology
 * Glaciology
 * Atmospheric sciences
+
+## top down approach
+1. Human <---> Environment
+2. (Interaction of organ systems) <---> (Interaction of environment systems)
+3. (Interaction of organs, tissues and cells) <---> (Interaction of environment objects)
+4. (Interaction of molecules and atoms) <---> (Interaction of molecules and atoms)
