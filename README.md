@@ -191,7 +191,6 @@ Informatics: about the computer systems around you
 * data structures and algorithms
 * databases and digital libraries
 * distributed, parallel and cluster computing
-* emerging technologies
 * formal languages and automata theory
 * graphics
 * hardware architecture
@@ -218,22 +217,9 @@ Informatics: about the computer systems around you
 
 Physics: about the world phenomena around you
 * Astronomy
-  * Astrodynamics
-  * Astrometry
-  * Astrophysics
-  * Celestial mechanics
-  * Extragalactic astronomy
-  * Galactic astronomy
-  * Physical cosmology
-  * Planetary science
-  * Stellar astronomy
 * Atmospheric physics
 * Atomic, molecular, and optical physics
-  * Optics
 * Biophysics
-  * Neurophysics
-  * Polymer physics
-  * Quantum biology
 * Chemical physics
 * Computational physics
 * Condensed matter physics
@@ -263,8 +249,6 @@ Physics: about the world phenomena around you
 * Plasma physics
 * Quantum physics
 * Relativity
-  * General Relativity
-  * Special Relativity
 * Other
   * Agrophysics
   * Soil physics
