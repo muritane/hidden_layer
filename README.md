@@ -274,3 +274,16 @@ Earth science: about the planet you live on
 2. (Interaction of organ systems) <---> (Interaction of environmental systems)
 3. (Interaction of organs, tissues and cells) <---> (Interaction of environmental objects)
 4. (Interaction of molecules and atoms) <---> (Interaction of molecules and atoms)
+
+## Learning plan
+The idea is mostly to give a goal and listen most of the time to students what did they do. Organizing in groups: students work on different topics that need to be combined for a whole system.
+* Implementing 1st and 2nd point of the top down approach to have an overview: 1-2
+* Implementing each organ system and each environmental system in depth up to organs and environmental objects respectively: 11-13
+* Implementing organs, tissues, and cells: 5-7
+* Implementing environmental objects with basic functionality, e.g. country, forest, vulcan, human, glacier, ozon layer, river, light, air, cloud, sun, internet, banking, shop, soil, ocean, wind, stream, electricity, gravity, community, plants, animals, fungi, etc.: 10-15
+* Implementing parts of the objects with basic functionality, e.g. genom, neurons, brain, tree, oxygen, pc, smartphone, website, robots, nutrients, water, electromagnetic waves, fire, ice, current, etc.: 10-15
+* Implementing concepts with basic functionality, e.g. memory, music, art, literature, work, industry, capitalism, socialism, communism, finance, money, learning, behaviour, emotions, machine learning, artificial intelligence, etc.: 20-25
+* Implementing molecules and atoms: 5-8 
+* Implementing concepts in depth, e.g. spiking and artificial neural networks, vision, etc.: 15-20
+
+
