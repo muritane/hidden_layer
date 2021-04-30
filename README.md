@@ -276,7 +276,17 @@ Earth science: about the planet you live on
 4. (Interaction of molecules and atoms) <---> (Interaction of molecules and atoms)
 
 ## Learning plan
-The idea is mostly to give a goal and listen most of the time to students what did they do. Organizing in groups: students work on different topics that need to be combined for a whole system.
+The idea is mostly to give a goal and listen most of the time to students what did they do. 
+* At the beginning: defining goal and constraints, motivating, introducing of something useful, showing the desired result
+* In the process: students explain what already is done, what still needs to be done, what problems the currently have and ask other students to help them
+* At the end: students explain how they achieved the result, what was learned, what should have been done before
+
+Organizing in groups: students work on different topics that need to be combined for a whole system.
+* At the beginning: distributing topics, motivating to collaboration, introducing of something useful for cooperation, showing the desired result of working in a team
+* In the process: students explain how is the communication in the team
+* At the end: students explain about the positive and negative aspects of the collaboration
+
+Plan order is according to "less details" -> "more details":
 * Implementing 1st and 2nd point of the top down approach to have an overview: 1-2
 * Implementing each organ system and each environmental system in depth up to organs and environmental objects respectively: 11-13
 * Implementing organs, tissues, and cells: 5-7
