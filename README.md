@@ -38,6 +38,7 @@ Idea:
 
 Desired result:
 * Less frustation because learning is done in the hidden layer and not explicitly, i.e. tools are learned in the hidden layer, e.g. programming or math.
+* Better understanding because of learning associations that are directly connected to you 
 * More motivation because there is a specific application.
 * More productivity because something will be built.
 * More self organization because no one says how to learn in the hidden layer.
