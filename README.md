@@ -4,6 +4,8 @@ Target group: people that want to learn how learn
 
 Idea: hidden layer & build it yourself
 
+Focus: human and immediate environment
+
 Desired result: engineering way of thinking
 
 Procedure: teaching course
@@ -36,6 +38,7 @@ Idea:
 
 Desired result:
 * Less frustation because learning is done in the hidden layer and not explicitly, i.e. tools are learned in the hidden layer, e.g. programming or math.
+* Better understanding because of learning associations that are directly connected to you 
 * More motivation because there is a specific application.
 * More productivity because something will be built.
 * More self organization because no one says how to learn in the hidden layer.
@@ -44,12 +47,12 @@ Desired result:
 * More efficiency: what is learned can be applied in other areas, as the knowlegde is based on real world applications. 
 
 Focus:
-* Human and immediate environment:
-  * Physiology: about your body
-  * Neuroscience: about you
-  * Informatics: about the computer systems around you
-  * Physics: about the world phenomena around you
-  * Earth science: about the planet you live on
+* Physiology: about your body
+* Neuroscience: about you
+* Sociology: about people around you
+* Informatics: about the computer systems around you
+* Physics: about the world phenomena around you
+* Earth science: about the planet you live on
 
 Procedure:
 * Take a topic to learn
@@ -61,16 +64,16 @@ Location: small room or online, later expansion
 
 Target group: students, later children and adults
 
-Marketing: social media mostly, open-door day
+Marketing: social media mostly, open days
 
 Staff: teachers, secretary
 
 Costs: staff, marketing, occupancy, facility and teaching materials, operation costs, food and consumables
 
-## detailed programming example
+## programming example
 Target group: students
 
-To learn: basic programming skills
+To learn: basic programming
 
 Procedure:
 * Introduction: What should motivate to learn new things?
@@ -88,5 +91,210 @@ Procedure:
   * Desired output: Showing a notebook example
   * Body can only grow if there are oxygen and nutrients
 
+## focus expansion
+Physiology: about your body
+* Composition
+  * Systems
+    * Circulatory
+    * Digestive
+    * Endocrine
+    * Immune
+    * Integumentary
+    * Lymphatic
+    * Musculoskeletal
+    * Nervous
+    * Reproductive
+    * Respiratory
+    * Urinary
+  * Organs
+  * Tissues
+  * Cells
+    * Genom
+  * Molecules
+  * Elements
+* Other organisms
+  * Plants
+  * Animals
+  * Fungi
+
+Neuroscience: about you
+* Affective
+* Behavioral
+* Cellular
+* Clinical
+* Cognitive
+* Computational
+* Cultural
+* Developmental
+* Evolutionary
+* Molecular
+* Neural engineering
+* Neuroanatomy
+* Neurochemistry
+* Neuroethology
+* Neurogastronomy
+* Neurogenetics
+* Neuroimaging
+* Neuroimmunology
+* Neuroinformatics
+* Neurolinguistics
+* Neurophysics
+* Neurophysiology
+* Neuropsychology
+* Paleoneurobiology
+* Social neuroscience
+* Systems neuroscience
+
+Sociology: about people around you
+* Culture
+  * Art
+  * Music
+  * Literature
+* Criminality, deviance, law and punishment
+* Communications and information technologies
+  * Internet and digital media
+  * Media
+* Economic sociology
+  * Work
+  * Employment
+  * Industry
+* Education
+* Environment
+  * Human ecology
+  * Social pre-wiring 
+* Family, gender, and sexuality
+* Health, illness, and the body
+  * Death, dying, bereavement
+* Knowledge and science
+* Leisure
+* Peace, war, and conflict
+* Political sociology
+* Public sociology
+* Race and ethnic relations
+* Religion
+* Social change and develepment
+* Social networks
+* Social psychology
+* Stratification, poverty, and inequality
+* Urban and rural sociology
+  * Community sociology
+
+Informatics: about the computer systems around you
+* artificial intelligence
+* computation and language
+* computational complexity
+* computational engineering, finance, and science
+* computational geometry
+* computational game theory
+* computer vision and pattern recognition
+* computers and society
+* cryptography and security
+* data structures and algorithms
+* databases and digital libraries
+* distributed, parallel and cluster computing
+* formal languages and automata theory
+* graphics
+* hardware architecture
+* human-computer Interaction
+* information retrieval
+* information theory
+* logic in computer science
+* machine learning
+* mathematical software
+* multiagent systems
+* multimedia
+* networking and internet architecture
+* neural computing and evolutionary computing
+* numerical analysis
+* operating systems
+* performance
+* programming languages
+* robotics
+* social and information networks
+* software engineering
+* sound
+* symbolic computation
+* systems and control
+
+Physics: about the world phenomena around you
+* Astronomy
+* Atmospheric physics
+* Atomic, molecular, and optical physics
+* Biophysics
+* Chemical physics
+* Computational physics
+* Condensed matter physics
+* Electricity
+* Electromagnetism
+* Geophysics
+* Magnetism
+* Mathematical physics
+* Mechanics
+  * Aerodynamics
+  * Biomechanics
+  * Classical mechanics
+  * Kinematics
+  * Homeokinetics
+  * Continuum mechanics
+  * Dynamics
+  * Fluid mechanics
+  * Fluid statics
+  * Fluid kinematics
+  * Fluid dynamics
+  * Statics
+* Statistical mechanics
+* Thermodynamics
+* Nuclear physics
+* Particle physics
+* Psychophysics
+* Plasma physics
+* Quantum physics
+* Relativity
+* Other
+  * Agrophysics
+  * Soil physics
+  * Cryogenics
+  * Econophysics
+  * Materials physics
+  * Vehicle dynamics
+  * Philosophy of physics
+
+Earth science: about the planet you live on
+* Geology
+* Physical geography
+* Geophysics and geodesy
+* Geochemistry
+* Soil science
+* Ecology
+* Hydrology, oceanography and limnology
+* Glaciology
+* Atmospheric sciences
+
+## top down approach
+1. Human <---> Environment
+2. (Interaction of organ systems) <---> (Interaction of environmental systems)
+3. (Interaction of organs, tissues and cells) <---> (Interaction of environmental objects)
+4. (Interaction of molecules and atoms) <---> (Interaction of molecules and atoms)
+
+## Learning plan
+The idea is mostly to give a goal and listen most of the time to students what did they do. 
+* At the beginning: defining goal and constraints, motivating, introducing of something useful, showing the desired result
+* In the process: students explain what already is done, what still needs to be done, what problems the currently have and ask other students to help them
+* At the end: students explain how they achieved the result, what was learned, what should have been done before
+
+Organizing in groups: students work on different topics that need to be combined for a whole system.
+* At the beginning: distributing topics, motivating to collaboration, introducing of something useful for cooperation, showing the desired result of working in a team
+* In the process: students explain how is the communication in the team
+* At the end: students explain about the positive and negative aspects of the collaboration
+
+Plan order is according to "less details" -> "more details":
+* Implementing 1st and 2nd point of the top down approach to have an overview: 1-2
+* Implementing each organ system and each environmental system in depth up to organs and environmental objects respectively: 11-13
+* Implementing organs, tissues, and cells: 5-7
+* Implementing environmental objects with basic functionality, e.g. country, forest, vulcan, human, glacier, ozon layer, river, light, air, cloud, sun, internet, banking, shop, soil, ocean, wind, stream, electricity, gravity, community, plants, animals, fungi, etc.: 10-15
+* Implementing parts of the objects with basic functionality, e.g. genom, neurons, brain, tree, oxygen, pc, smartphone, website, robots, nutrients, water, electromagnetic waves, fire, ice, current, etc.: 10-15
+* Implementing concepts with basic functionality, e.g. memory, music, art, literature, work, industry, capitalism, socialism, communism, finance, money, learning, behaviour, emotions, machine learning, artificial intelligence, etc.: 20-25
+* Implementing molecules and atoms: 5-8 
+* Implementing concepts in depth, e.g. spiking and artificial neural networks, vision, etc.: 15-20
 
 
