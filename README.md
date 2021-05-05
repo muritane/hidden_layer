@@ -6,7 +6,7 @@ Pretty easy to answer: better models of reality
 * Medicine: better model of the human body to heal it more efficiently
 * Physics: better models of phenomena to make use of these phenomena
 * Education: better model of the brain to make learning more efficient
-* Earth science: better model of the earth to predict natural disasters and to make use all its resources
+* Earth science: better model of the earth to predict natural disasters and to make use of all its resources
 
 So what is a common element?
 * Medicine: human body
