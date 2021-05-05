@@ -1,4 +1,35 @@
 # hidden_layer
+
+Why learn? Why do so much?
+
+Pretty easy to answer: better models of reality
+* Medicine: better model of the human body to heal it more efficiently
+* Physics: better models of phenomena to make use of these phenomena
+* Education: better model of the brain to make learning more efficient
+* Earth science: better model of the earth to predict natural disasters and to make use of all its resources
+
+So what is a common element?
+* Medicine: human body
+* Physics: for humans
+* Education: human brain
+* Earth science: for humans
+
+Conclusion: begin with the human
+
+Associations:
+* 1 element => 0: no alternatives, pure trust, no differences, no comparison possible, dogmatic way of thinking
+* 2 elements => 1: alternative, difference and comparison possible
+* 3 elements => 3: 1-2, 1-3, 2-3 
+* 4 elements => 6: 1-2, 1-3, 1-4, 2-3, 2-4, 3-4
+* n elements => n(n-1)/2
+
+=> associations grow non-linearly if there are enough connections between elements
+
+=> there is a need for more elements and more connections
+
+=> elements can be intellectual objects or concepts like model of reality, human body, phenomena in the environment and connections are e.g. usages of knowledge about human body and phenomena to constantly update the model of reality
+
+
 ## short
 Target group: people that want to learn how learn
 
