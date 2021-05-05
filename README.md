@@ -16,6 +16,16 @@ So what is a common element?
 
 Conclusion: begin with the human
 
+Associations:
+* 1 element => 0: no alternatives, pure trust, no differences, no comparison possible, dogmatic way of thinking
+* 2 elements => 1: alternative, difference and comparison possible
+* 3 elements => 3: 1-2, 1-3, 2-3 
+* 4 elements => 6: 1-2, 1-3, 1-4, 2-3, 2-4, 3-4
+* n elements => n(n-1)/2
+
+=> grows non-linearly
+
+
 ## short
 Target group: people that want to learn how learn
 
