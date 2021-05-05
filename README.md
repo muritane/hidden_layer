@@ -23,7 +23,11 @@ Associations:
 * 4 elements => 6: 1-2, 1-3, 1-4, 2-3, 2-4, 3-4
 * n elements => n(n-1)/2
 
-=> grows non-linearly
+=> associations grow non-linearly if there are enough connections between elements
+
+=> there is a need for more elements and more connections
+
+=> elements can be intellectual objects or concepts like model of reality, human body, phenomena in the environment and connections are e.g. usages of knowledge about human body and phenomena to constantly update the model of reality
 
 
 ## short
