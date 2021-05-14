@@ -4,10 +4,58 @@ Do you struggle to learn?
 
 Do you have problems in the school or university?
 
-Do you find everything boring?
+Do you find everything boring or too difficult?
+
+Do you hate your current learning method and want to find something that is more relevant to you? 
 
 Do you feel not confident about your knowledge?
 
+Do you think you will be replaced by a robot?
+
+Do you feel passionate about science but don't know where to start?
+
+Do you think you should learn something more meaningful?
+
+I want to present you my learning method that I created throughout my lifetime. 
+
+This learning method is biologically inspired und therefore tends to be more natural than the ones in the schools.
+
+But do not expect to use this method as some magic.
+
+It is necessary to have some experience to understand it in depth.
+
+So take your time and try it out.
+
+The main goal of this learning method is not make you good at something specific or get a high score in a specific subject like math.
+
+It is more like a good foundation for a building.
+
+You can not build a high story building without an appropriate foundation.
+
+Summarized, this learning method is highly effective in creating an outstanding knowledge foundation.
+
+If you think that you lack this knowledge foundation then send me a symbolic price of you investing in yourself, let's say 1 euro.
+
+This will be your starting date of learning in accordance to your brain.
+
+I will send you a link to a video explaining the learning method and the background of it.
+
+Just try it out for 2 to 4 weeks and compare your knowledge to how was it before.
+
+If this method really does not work for you I will send you your money back.
+
+This learning method is my passion.
+
+Therefore I want to share it with as many people as possible to make their learning more interesting and pleasurable.
+
+I take symbolic price to make sure that you really want to learn.
+
+I would like to have a feedback from you, so that I can make adjustments if necessary or I forgot to explain something.
+
+
+
+
+Symbolic price: 1 euro
 
 
 
