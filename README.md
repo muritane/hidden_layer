@@ -1,3 +1,16 @@
+# intro video
+
+Do you struggle to learn? 
+
+Do you have problems in the school or university?
+
+Do you find everything boring?
+
+Do you feel not confident about your knowledge?
+
+
+
+
 # hidden_layer
 
 Why learn? Why do so much?
