@@ -30,7 +30,7 @@ The main goal of this learning method is not for you become good at anything in 
 
 It is more like having a good foundation for a building.
 
-You cannot build a building with many floors without an appropriate foundation.
+You cannot construct a building with many floors without an appropriate foundation.
 
 In summary, this method of learning is very effective in creating an outstanding knowledge foundation.
 
