@@ -39,7 +39,7 @@ Less talking more doing? Lets have some demo stuff!
 * polar coordinates
 * augmented reality
 
-If you think you lack this knowledge foundation, send me a symbolic price that you inverst in yourself, lets say 1 euro.
+If you think you lack this knowledge foundation, send me a symbolic amount that you inverst in yourself, lets say 1 euro.
 
 This will be your start date for learning in accordance with your brain.
 
@@ -47,7 +47,7 @@ I will send you a link to a video explaining the learning method and its backgro
 
 Just try it out for 2 to 4 weeks and compare your knowledge with how it was before.
 
-If this method really does not work for you, you will get your money back.
+If this method really does not work for you, you will get your 1 euro back.
 
 This learning method is my passion.
 
