@@ -30,19 +30,22 @@ The main goal of this learning method is not for you become good at anything in 
 
 It is more like having a good foundation for a building.
 
-You cannot build a building with many floors without an appropriate foundation.
+You cannot construct a building with many floors without an appropriate foundation.
 
 In summary, this method of learning is very effective in creating an outstanding knowledge foundation.
 
-If you think you lack this knowledge foundation, send me a symbolic price that you inverst in yourself, lets say 1 euro.
+Less talking more doing? Lets have some demo stuff!
+* pinhole model
+* polar coordinates
+* augmented reality
+
+If you think you lack this knowledge foundation, send me a symbolic amount that you inverst in yourself, lets say 1 euro.
 
 This will be your start date for learning in accordance with your brain.
 
 I will send you a link to a video explaining the learning method and its background.
 
 Just try it out for 2 to 4 weeks and compare your knowledge with how it was before.
-
-If this method really does not work for you, you will get your money back.
 
 This learning method is my passion.
 
@@ -51,7 +54,6 @@ Therefore, I want to share it with as many people as possible to make their lear
 I take symbolic price to make sure that you really want to learn and to force you to put some effort into it for yourself.
 
 I would like to have feedback from you so that I can make adjustments if necessary or if I  have forgotten to explain something.
-
 
 
 # hidden_layer
