@@ -47,8 +47,6 @@ I will send you a link to a video explaining the learning method and its backgro
 
 Just try it out for 2 to 4 weeks and compare your knowledge with how it was before.
 
-If this method really does not work for you, you will get your 1 euro back.
-
 This learning method is my passion.
 
 Therefore, I want to share it with as many people as possible to make their learning more interesting and enjoyable.
