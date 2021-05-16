@@ -8,7 +8,9 @@ Do you find everything boring or too difficult?
 
 Do you hate your current method of learning and want to find something that is more relevant to you? 
 
-Do you feel not confident about your knowledge?
+Do you think you need a learning method that is specifically designed for you?
+
+Do you feel not confident about your knowledge or skills?
 
 Do you think you will be replaced by a robot?
 
@@ -20,13 +22,15 @@ I would like to introduce you my learning method that I have developed throughou
 
 This learning method is biologically inspired und therefore tends to be more natural than the one offered in schools.
 
+It is as individual and as relevant as as possible.
+
 But don't expect to use this method to work like magic.
 
 It is necessary to have some experience to understand it in depth.
 
-So take your time and try it out.
+So take your time and try it out, e.g. 1 or 2 months.
 
-The main goal of this learning method is not for you become good at anything in particular or to get a high score in a particular subject like math.
+The main goal of this learning method is not for you to become good at anything in particular or to get a high score in a particular subject like math.
 
 It is more like having a good foundation for a building.
 
@@ -34,7 +38,7 @@ You cannot construct a building with many floors without an appropriate foundati
 
 In summary, this method of learning is very effective in creating an outstanding knowledge foundation.
 
-Less talking more doing? Lets have some demo stuff!
+Less talking more doing? Yeah! Lets have some demo stuff!
 * pinhole model
 * polar coordinates
 * augmented reality
