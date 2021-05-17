@@ -12,11 +12,11 @@ Do you think you need a learning method that is specifically designed for you?
 
 Do you feel not confident about your knowledge or skills?
 
+Do you think you should learn something more meaningful?
+
 Do you think you will be replaced by a robot?
 
 Do you feel passionate about science but don't know where to start?
-
-Do you think you should learn something more meaningful?
 
 I would like to introduce you my learning method that I have developed throughout my life. 
 
@@ -28,28 +28,52 @@ But don't expect to use this method to work like magic.
 
 It is necessary to have some experience to understand it in depth.
 
-So take your time and try it out, e.g. 1 or 2 months.
-
 The main goal of this learning method is not for you to become good at anything in particular or to get a high score in a particular subject like math.
 
 It is more like having a good foundation for a building.
 
-You cannot construct a building with many floors without an appropriate foundation.
+You cannot construct a building with many floors without an appropriate base, right?
 
 In summary, this method of learning is very effective in creating an outstanding knowledge foundation.
 
 Less talking more doing? Yeah! Lets have some demo stuff!
+
+If you use my learning method you will easily create simple apps such as this one:  
 * pinhole model
+
+I implemented this program to understand better how cameras work.
+
+E.g. you can see that changing distance between the camera and the object results in the smaller object on the image plane.
+
+There are some other parameters that I will not explain, but you get the idea, right?
+
+I implemented the next one to understand basics in robotics:  
 * polar coordinates
+
+It is just a simple robot arm model with three degrees of freedom: shoulder, elbow and wrist angles
+
+It is fun to play around while understanding the concept.
+
+Now let's see the most interesting one.
 * augmented reality
 
-If you think you lack this knowledge foundation, send me a symbolic amount that you inverst in yourself, lets say 1 euro.
+It is a very simple augmented reality application.
+
+You can move this cube around.
+
+It is quite intuitive to use.
+
+And this application has helped me really to understand the underlying principles.
+
+Ok, that's it.
+
+So if you think you lack this knowledge foundation, send me a symbolic amount that you inverst in yourself, lets say 1 euro.
 
 This will be your start date for learning in accordance with your brain.
 
 I will send you a link to a video explaining the learning method and its background.
 
-Just try it out for 2 to 4 weeks and compare your knowledge with how it was before.
+Just try it out and compare your knowledge with how it was before.
 
 This learning method is my passion.
 
