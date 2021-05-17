@@ -586,7 +586,7 @@ That's it.
 
 Do you think the hidden learning method is worth a try?
 
-If you find it useful and relevant to you, please can you leave a comment here if something 
+If you find it useful and relevant to you, please leave a comment here if something 
 has not been sufficiently explained and also for the introductory video so that other people know about it.
 
 Thank you!
