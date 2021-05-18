@@ -205,7 +205,7 @@ Let's talk a little bit in depth about the hidden layer learning method.
 
 I already mentioned that the hidden layer learning method is intended mostly for people who want to learn how to learn.
 
-But there are other groups that are similar, but described with other words like:
+But there are also other groups that are similar but described in different words, such as:
 
 People who are not sure what to do with life.
 
