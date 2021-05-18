@@ -4,9 +4,7 @@ Hello, hello, everyone
 
 I am very happy to be able to introduce my hidden layer learning method to you.
 
-Perhaps you have heard of a similar Feynman technique 
-
-It is about defining a very difficult goal and learning for it
+Perhaps you have heard of this Feynman technique which is about defining a very difficult goal and learning for it.
 
 We add general to this Feynman technique so that we can use it for much easier goals as well.
 
